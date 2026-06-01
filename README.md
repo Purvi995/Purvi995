@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there, I'm Purvi 👋<br><br># 🚀 About Me:<br>* 🎓 CSE Student passionate about technology and software development<br>* 💻 Currently mastering Java, DSA, and Web Development<br>* 🌱 Learning one bug, one project, and one commit at a time<br>* 🤝 Open to collaborating on exciting tech projects and hackathons<br>* 🎯 Working towards becoming a skilled Software Development Engineer<br>* 📚 Believer in continuous learning and building things that matter<br>* ⚡ Fun fact: My code works best right after I say, "Why isn't this working?"<br>
+Hi there, I'm Purvi 👋<br><br>* 🎓 CSE Student passionate about technology and software development<br>* 💻 Currently mastering Java, DSA, and Web Development<br>* 🌱 Learning one bug, one project, and one commit at a time<br>* 🤝 Open to collaborating on exciting tech projects and hackathons<br>* 🎯 Working towards becoming a skilled Software Development Engineer<br>* 📚 Believer in continuous learning and building things that matter<br>* ⚡ Fun fact: My code works best right after I say, "Why isn't this working?"<br>
 
 
 ## 🌐 Socials:
